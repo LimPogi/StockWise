@@ -1,2 +1,2 @@
-// Change this only if your backend uses a different address.
-window.STOCKWISE_API_BASE = "http://localhost:5000/api";
+
+window.STOCKWISE_API_BASE = "https://stockwise-3996.onrender.com/api";
